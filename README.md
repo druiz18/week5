@@ -1,5 +1,5 @@
 # week5
-DIEGO ALEJANDRO RUIZ ALFONSO - ppmurcia@ucundinamarca.edu.co - Líder de métricas
+DIEGO ALEJANDRO RUIZ ALFONSO - diegoaruiz@ucundinamarca.edu.co - Líder de métricas
 PEDRO PASCUAL MURCIA VARGAS - ppmurcia@ucundinamarca.edu.co - Líder de documentación
 JHON EDUARD TINJACA CRUZ - jetinjaca@ucundinamarca.edu.co - Líder de experimento
 JULIAN DAVID SILVA GUZMAN - jdsilva@ucundinamarca.edu.co - Líder
